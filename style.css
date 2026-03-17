@@ -1,0 +1,119 @@
+body{
+    font-family: Arial;
+    margin:0;
+    background:#000000;
+    }
+    
+    /* Navbar */
+    
+    .navbar{
+    background:linear-gradient(90deg,#000000,#ff0000);
+    padding:15px;
+    }
+    
+    .navbar-brand{
+    font-size:24px;
+    font-weight:bold;
+    }
+    
+    .navbar-nav .nav-link{
+    color:white !important;
+    margin-left:15px;
+    }
+    
+    .navbar-nav .nav-link:hover{
+    color:#ffc400 !important;
+    }
+    
+    /* Banner */
+    
+    .banner{
+    height:500px;
+    background-image:url("360_F_49673573_Xw6AmOHS4IVs7Z0qgveXpGPJI9r3elL1.jpg");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    color:rgb(184, 25, 25);
+    }
+    
+    .banner-box{
+    background:rgba(0, 0, 0, 0.6);
+    padding:40px;
+    border-radius:10px;
+    }
+    
+    /* Movie Card */
+    
+    .movie-card{
+    border:none;
+    box-shadow:0 5px 15px rgba(255, 0, 0, 0.628);
+    transition:0.3s;
+    }
+    
+    .movie-card:hover{
+    transform:scale(1.05);
+    }
+    
+    /* Footer */
+    
+    footer{
+    background:#000000;
+    color:rgb(255, 255, 255);
+    padding:30px;
+    margin-top:60px;
+    }
+    
+    footer a{
+    color:white;
+    margin:0 10px;
+    text-decoration:none;
+    }
+    
+    footer a:hover{
+    color:#ff0000;
+    }
+    /* เปลี่ยนสีตัวอักษรหัวข้อทั้งหมด */
+
+h1, h2, h3, h4, h5{
+    color:#ff0000;
+    }
+    
+    /* เปลี่ยนสีข้อความทั่วไป */
+    
+    p{
+    color:#333333;
+    }
+    
+    /* เปลี่ยนสีเมนู Navbar */
+    
+    .navbar-nav .nav-link{
+    color:#000000 !important;
+    }
+    
+    /* เปลี่ยนสีเมื่อเอาเมาส์ไปชี้ */
+    
+    .navbar-nav .nav-link:hover{
+    color:#fff700 !important;
+    }
+    
+    /* เปลี่ยนสีชื่อหนังในการ์ด */
+    
+    .card-title{
+    color:#ff0000;
+    font-weight:bold;
+    }
+    
+    /* เปลี่ยนสี Footer */
+    
+    footer{
+    color:#ff0000;
+    }
+    
+    /* เปลี่ยนสีลิงก์ใน Footer */
+    
+    footer a{
+    color:#ff0000;
+    }
